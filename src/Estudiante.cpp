@@ -1,13 +1,10 @@
 #include <iostream>
 #include "Estudiante.h"
 
-Estudiante::Estudiante() {
-    id = -1;
-    nombre = "";
-}
+int Estudiante::internalId = 1;
 
-Estudiante::Estudiante(int ident, const string& nom) {
-    id = ident;
+Estudiante::Estudiante(const string& nom) {
+    id = internalId++;
     nombre = nom;
 }
 

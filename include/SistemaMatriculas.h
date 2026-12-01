@@ -1,3 +1,4 @@
+#pragma once // evitar inclusiones múltiples
 #include <iostream>
 #include <map>
 #include <set>
@@ -9,13 +10,13 @@ using namespace std;
 class SistemaMatriculas{
 private:
     map<int, Estudiante> estudiantes;
-    set<string> asignaturas;
-    map<string, set<int>> matriculas;
+    set<Asignatura> asignaturas;
+    map<string, set<int>> matriculas;// asignatura -> id estudiante
 
 public:
 
     SistemaMatriculas();
-    SistemaMatriculas(map<int, Estudiante> student,set<string> subject, map<string, set<int>> matri);
+    SistemaMatriculas(map<int, Estudiante> student,set<Asignatura> subject, map<string, set<int>> matri);
 
         /* ----- Gestión de estudiantes ----- */
     //**
@@ -23,7 +24,7 @@ public:
     // @param id numero de identificacion para el nuevo estudiante
     // @param nombre del nuevo estudiante  
     // */
-    void altaEstudiante(int id, const string& nombre);
+    void altaEstudiante(const string& nombre);
 
     //* 
     // @brief Elimina el estudiante de identificador id de estudiantes
@@ -56,8 +57,8 @@ public:
     /* ----- Consultas ----- */
     void listarEstudiantes() const ;
 
-    void listarAsignaturas() const 
-    ;
+    void listarAsignaturas() const;
+
     void estudiantesPorAsignatura(const string& asignatura) const ;
 
 };

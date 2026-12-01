@@ -1,5 +1,8 @@
+#pragma once // evitar inclusiones múltiples
 #include <iostream>
 #include <string>
+
+using namespace std;
 
 class Asignatura {
     private: 
@@ -10,10 +13,6 @@ class Asignatura {
 
     public:
     /*
-    * @brief Constructor por defecto.
-    */
-    Asignatura();
-    /*
     * @brief Constructor.
     * @param nom el nombre de la asignatura.
     */
@@ -22,4 +21,6 @@ class Asignatura {
     * @brief Devuelve el nombre de la asignatura.
     */
     string getNombre() const;
+
+    bool operator<(const Asignatura& otra) const;
 };
