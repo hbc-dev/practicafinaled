@@ -1,0 +1,47 @@
+\doxysection{Sistema\+Matriculas.\+h}
+\hypertarget{SistemaMatriculas_8h_source}{}\label{SistemaMatriculas_8h_source}\index{include/SistemaMatriculas.h@{include/SistemaMatriculas.h}}
+\mbox{\hyperlink{SistemaMatriculas_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once\ }\textcolor{comment}{//\ evitar\ inclusiones\ múltiples}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <set>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Asignatura_8h}{Asignatura.h}}"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Estudiante_8h}{Estudiante.h}}"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{00013\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classSistemaMatriculas}{SistemaMatriculas}}\{}
+\DoxyCodeLine{00014\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00015\ \ \ \ \ map<int,\ Estudiante>\ \mbox{\hyperlink{classSistemaMatriculas_a8756bb6bc01911c35d4df9b42a2b674c}{estudiantes}};}
+\DoxyCodeLine{00016\ \ \ \ \ set<Asignatura>\ \mbox{\hyperlink{classSistemaMatriculas_a43a3a0a9eee764593cb7aea5833a9a31}{asignaturas}};}
+\DoxyCodeLine{00017\ \ \ \ \ map<string,\ set<int>>\ \mbox{\hyperlink{classSistemaMatriculas_a0d6347b1356815e856fb1ed24a4de79b}{matriculas}};\textcolor{comment}{//\ asignatura\ -\/>\ id\ estudiante}}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classSistemaMatriculas_a36418581bdcac2dd9ed623d3708172bf}{SistemaMatriculas}}();}
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{classSistemaMatriculas_a36418581bdcac2dd9ed623d3708172bf}{SistemaMatriculas}}(map<int,\ Estudiante>\ student,set<Asignatura>\ subject,\ map<\textcolor{keywordtype}{string},\ set<int>>\ matri);}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \textcolor{comment}{/*\ -\/-\/-\/-\/-\/\ Gestión\ de\ estudiantes\ -\/-\/-\/-\/-\/\ */}}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSistemaMatriculas_a93464d310dfe66d3b351a8729b1bfd74}{altaEstudiante}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ nombre);}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSistemaMatriculas_acbf815708638cce79095505a747256ea}{bajaEstudiante}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id})\ ;}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{comment}{/*\ -\/-\/-\/-\/-\/\ Gestión\ de\ asignaturas\ -\/-\/-\/-\/-\/\ */}}
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSistemaMatriculas_a46387592f988cbd924e10a681a74bd96}{crearAsignatura}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ nombre)\ ;}
+\DoxyCodeLine{00043\ \ \ \ \ }
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSistemaMatriculas_a8db6ae6560044a260640db08048a5632}{eliminarAsignatura}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ name)\ ;}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{comment}{/*\ -\/-\/-\/-\/-\/\ Matrículas\ -\/-\/-\/-\/-\/\ */}}
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSistemaMatriculas_a2bbc3fc301a2a94aa302130f594769e5}{matricular}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ asignatura)\ ;}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSistemaMatriculas_a147df32c7a6465194f0dafa7306b5177}{desmatricular}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ asignatura);}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{comment}{/*\ -\/-\/-\/-\/-\/\ Consultas\ -\/-\/-\/-\/-\/\ */}}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00070\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSistemaMatriculas_a0db0f6a8651d5bfdd4ac056932553fe0}{listarEstudiantes}}()\ \textcolor{keyword}{const}\ ;}
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSistemaMatriculas_a17e2b3f8125931449219d8ce0bad0e3f}{listarAsignaturas}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSistemaMatriculas_a4ec30a2023935e59acf36f28f2354396}{estudiantesPorAsignatura}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{string}\&\ asignatura)\ \textcolor{keyword}{const}\ ;}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00082\ \};}
+
+\end{DoxyCode}

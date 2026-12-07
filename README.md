@@ -42,35 +42,50 @@ Cada opción tiene un código concreto que se deberá teclear por consola y son 
 - Esqueleto del proyecto
 - Cálculo de eficiencias
 - Pequeñas aportaciones dentro del repositorio.
+- Generacion del doxyfile
 
 ## Análisis de eficiencia
 
 ### Inserción y búsqueda en set y en map.
-- Inserción 
-- Uso de inserción de set
-- n = nº de asignaturas de set 'asignaturas'
 
-- //Complejidad total O(log(n))
+- Uso de inserción de set
+
+        n = nº de asignaturas de set 'asignaturas'
+
+        Complejidad total 
+
+        O(log(n))
 
 - Uso de la inserción en el map estudiantes
-- n = nº de estudiantes de map 'estudiantes'
 
-- Complejidad total O(log(n))
+        n = nº de estudiantes de map 'estudiantes'
+
+        Complejidad total 
+
+        O(log(n))
 
 - Uso de la inserción en el map matriculas 
-- n = nº de asignaturas de map 'matriculas'
-- m = nº de estudiantes matriculados en la asignatura consultada (tamaño de el set dentro de asignatura)
 
-- Complejidad total O(log(n) + log(m))
+        n = nº de asignaturas de map 'matriculas'
+
+        m = nº de estudiantes matriculados en la asignatura consultada (tamaño de el set dentro de asignatura)
+
+        Complejidad total O(log(n) + log(m))
 
 - Uso de busqueda de set y map.
-- n = nº de asignaturas de map 'matriculas'
-- m = nº de estudiantes matriculados en la asignatura consultada (tamaño de el set dentro de asignatura)
-- k = nº de estudiantes totales (tamaño del map 'estudiantes')
 
-- Complejidad total: O(log n + m · log k)
-- Si m = 0 --> O(log n)
-- Si m > 0 --> O(m · log k)
+        n = nº de asignaturas de map 'matriculas'
+    
+        m = nº de estudiantes matriculados en la asignatura consultada (tamaño de el set dentro de asignatura)
+    
+        k = nº de estudiantes totales (tamaño del map 'estudiantes')
+    
+        Complejidad total: O(log n + m · log k)
+    
+        Si m = 0 --> O(log n)
+    
+        Si m > 0 --> O(m · log k)
+
 
 ### Impacto del uso de estas estructuras de datos en la escalabilidad del sistema.
 	

@@ -1,0 +1,82 @@
+\chapter{Práctica Final de Estructura de Datos\+: Sistema de Matrículas}
+\hypertarget{md_README}{}\label{md_README}\index{Práctica Final de Estructura de Datos: Sistema de Matrículas@{Práctica Final de Estructura de Datos: Sistema de Matrículas}}
+\label{md_README_autotoc_md0}%
+\Hypertarget{md_README_autotoc_md0}%
+\hypertarget{md_README_autotoc_md1}{}\doxysection{\texorpdfstring{Desarrolladores}{Desarrolladores}}\label{md_README_autotoc_md1}
+
+\begin{DoxyItemize}
+\item Hugo Baños Cabrera
+\item Reuben Alan Goldsborough Buick
+\end{DoxyItemize}\hypertarget{md_README_autotoc_md2}{}\doxysection{\texorpdfstring{¿\+Qué hemos realizado?}{¿Qué hemos realizado?}}\label{md_README_autotoc_md2}
+Se ha realizado un sistema básico de matriculación con las medidas básicas que se pedían del proyecto final. Permite mediante una consola interactiva\+:
+
+
+\begin{DoxyItemize}
+\item Añadir y eliminar alumnos.
+\item Añadir y eliminar asignaturas.
+\item Listar alumnos (Nombre \texorpdfstring{$\vert$}{|} ID).
+\item Listar asignaturas (Nombre).
+\item Matricular y desmatricular a un alumno de una asignatura.
+\item Listar alumnos matriculados en una asignatura concreta.
+\item Salir del sistema.
+\end{DoxyItemize}
+
+Cada opción tiene un código concreto que se deberá teclear por consola y son los siguientes\+:
+
+
+\begin{DoxyItemize}
+\item Añadir un alumno \texorpdfstring{$\vert$}{|} {\bfseries{3}}
+\item Eliminar un alumno \texorpdfstring{$\vert$}{|} {\bfseries{4}}
+\item Añadir una asignatura \texorpdfstring{$\vert$}{|} {\bfseries{5}}
+\item Eliminar una asignatura \texorpdfstring{$\vert$}{|} {\bfseries{6}}
+\item Listar alumnos \texorpdfstring{$\vert$}{|} {\bfseries{1}}
+\item Listar asignaturas \texorpdfstring{$\vert$}{|} {\bfseries{2}}
+\item Matricular a un alumno de una asignatura \texorpdfstring{$\vert$}{|} {\bfseries{8}}
+\item Desmatricular a un alumno de una asignatura \texorpdfstring{$\vert$}{|} {\bfseries{9}}
+\item Listar alumnos matriculados en una asignatura concreta \texorpdfstring{$\vert$}{|} {\bfseries{7}}
+\item Salir del sistema \texorpdfstring{$\vert$}{|} {\bfseries{0}}
+\end{DoxyItemize}\hypertarget{md_README_autotoc_md3}{}\doxysection{\texorpdfstring{Reparto del trabajo}{Reparto del trabajo}}\label{md_README_autotoc_md3}
+\hypertarget{md_README_autotoc_md4}{}\doxysubsection{\texorpdfstring{Hugo Baños Cabrera}{Hugo Baños Cabrera}}\label{md_README_autotoc_md4}
+
+\begin{DoxyItemize}
+\item Generación del repositorio de Git\+Hub y sus correspondientes ramas.
+\item Código íntegro del programa.
+\item Depuración del programa.
+\item Make\+File.
+\item Creación del README, así como su versión LITE en formato TXT.
+\end{DoxyItemize}\hypertarget{md_README_autotoc_md5}{}\doxysubsection{\texorpdfstring{Reuben Alan Goldsborough Buick}{Reuben Alan Goldsborough Buick}}\label{md_README_autotoc_md5}
+
+\begin{DoxyItemize}
+\item Esqueleto del proyecto
+\item Cálculo de eficiencias
+\item Pequeñas aportaciones dentro del repositorio.
+\item Generacion del doxyfile
+\end{DoxyItemize}\hypertarget{md_README_autotoc_md6}{}\doxysection{\texorpdfstring{Análisis de eficiencia}{Análisis de eficiencia}}\label{md_README_autotoc_md6}
+\hypertarget{md_README_autotoc_md7}{}\doxysubsection{\texorpdfstring{Inserción y búsqueda en set y en map.}{Inserción y búsqueda en set y en map.}}\label{md_README_autotoc_md7}
+
+\begin{DoxyItemize}
+\item Inserción
+\item Uso de inserción de set n = nº de asignaturas de set \textquotesingle{}asignaturas\textquotesingle{}
+\item Complejidad total O(log(n))
+\item Uso de la inserción en el map estudiantes n = nº de estudiantes de map \textquotesingle{}estudiantes\textquotesingle{}
+\item Complejidad total O(log(n))
+\item Uso de la inserción en el map matriculas n = nº de asignaturas de map \textquotesingle{}matriculas\textquotesingle{} m = nº de estudiantes matriculados en la asignatura consultada (tamaño de el set dentro de asignatura)
+\item Complejidad total O(log(n) + log(m))
+\item Uso de busqueda de set y map. n = nº de asignaturas de map \textquotesingle{}matriculas\textquotesingle{} m = nº de estudiantes matriculados en la asignatura consultada (tamaño de el set dentro de asignatura) = nº de estudiantes totales (tamaño del map \textquotesingle{}estudiantes\textquotesingle{})
+\item Complejidad total\+: O(log n + m · log k) Si m = 0 -\/-\/\texorpdfstring{$>$}{>} O(log n) Si m \texorpdfstring{$>$}{>} 0 -\/-\/\texorpdfstring{$>$}{>} O(m · log k)
+\end{DoxyItemize}\hypertarget{md_README_autotoc_md8}{}\doxysubsection{\texorpdfstring{Impacto del uso de estas estructuras de datos en la escalabilidad del sistema.}{Impacto del uso de estas estructuras de datos en la escalabilidad del sistema.}}\label{md_README_autotoc_md8}
+En cuanto a la inserción y la busqueda escalan bien con una eficiencia logaritmica, porque al duplicar n solo sumaremos 1 al coste, porque en base 2 \+: log2(2\+N) = 1 + log2(\+N).
+
+El listado escala linealmente con eficiencia O(n).Esto es inevitable para mostrar N elementos hay que recorrelos todos.
+
+Para nuestro sistema tambien se podria considerar el uso de un vector, en cuanto a la inserción veriamos una eficiencia de O(1) amortizado en el push\+\_\+back pero tendriamos una eficiencia de O(n log(n)) para la ordenacion, si se hace un sort una sola vez al final de la inserción. Además, el vector no garantiza la unicidad de forma intrínseca, habría que comprobarla manualmente en cada inserción recorrido von eficiencia O(n) , esto significa un aumento al de coste de desarrollo y riesgo de errores.
+
+Para este sistema tiene mas sentido usar set y map por su buena escalabilidad y su implementación intrínseca de ordenacion y elementos unicos. ~\newline
+\hypertarget{md_README_autotoc_md9}{}\doxysection{\texorpdfstring{Si hay algo que no funciona correctamente}{Si hay algo que no funciona correctamente}}\label{md_README_autotoc_md9}
+Todo funciona correctamente, tal y como se espera. En las entradas de enteros no se permite otra cosa más que enteros y en las entradas de texto se permite el uso de carácteres alfanuméricos.\hypertarget{md_README_autotoc_md10}{}\doxysection{\texorpdfstring{Si se ha usado algún LLM\+: cuál, cómo y porqué}{Si se ha usado algún LLM: cuál, cómo y porqué}}\label{md_README_autotoc_md10}
+Se ha utlizado Chat\+GPT para la comprensión de distintas técnicas empleadas en el proyecto y como herramienta guía para el autoaprendizaje. Ha sido utilizado sobretodo para resolver el problema de los errores al depurar valores incorrectos introducidos en el programa y ver como es posible usar JSON como archivo para introducir alumnos y asignaturas base como se pide en los ejercicios. Nuestra razón para utilizar este tipo de ficheros sobre los archivos de texto plano se basa en la facilidad y legibilidad de estos mismos y las facilidades que encontramos a la hora "{}picar"{} código.
+
+Se da fé de que solo se ha utilizado con fines autodidácticos y el código introducido ha sido completamente a mano incluso en los problemas anteriormente redactados donde si ha sido utilizado de forma íntegra.
+
+Se ha instalado un lector de JSON por comodidad y porque no lo tiene el lenguaje de forma nativa. sudo apt install nlohmann-\/json3-\/dev\hypertarget{md_README_autotoc_md11}{}\doxysection{\texorpdfstring{Fuentes que se han usado para el desarrollo de la practica}{Fuentes que se han usado para el desarrollo de la practica}}\label{md_README_autotoc_md11}
+Elementos didacticos del Profesor Miguel García Silvente (Presentaciones de clase). cplusplus.\+com . 
