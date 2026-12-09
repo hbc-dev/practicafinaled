@@ -1,0 +1,225 @@
+\doxysection{Sistema\+Matriculas Class Reference}
+\hypertarget{classSistemaMatriculas}{}\label{classSistemaMatriculas}\index{SistemaMatriculas@{SistemaMatriculas}}
+
+
+Sistema que gestiona matriculas.  
+
+
+
+
+{\ttfamily \#include $<$Sistema\+Matriculas.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classSistemaMatriculas_a36418581bdcac2dd9ed623d3708172bf}{Sistema\+Matriculas}} ()
+\item 
+\mbox{\hyperlink{classSistemaMatriculas_a095cb61f25d002eabf267d23084cee0d}{Sistema\+Matriculas}} (map$<$ int, \mbox{\hyperlink{classEstudiante}{Estudiante}} $>$ student, set$<$ \mbox{\hyperlink{classAsignatura}{Asignatura}} $>$ subject, map$<$ string, set$<$ int $>$ $>$ matri)
+\item 
+void \mbox{\hyperlink{classSistemaMatriculas_a93464d310dfe66d3b351a8729b1bfd74}{alta\+Estudiante}} (const string \&nombre)
+\begin{DoxyCompactList}\small\item\em Crea un nuevo estudiante y lo asigna a estudiantes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSistemaMatriculas_acbf815708638cce79095505a747256ea}{baja\+Estudiante}} (int id)
+\begin{DoxyCompactList}\small\item\em Elimina el estudiante de identificador id de estudiantes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSistemaMatriculas_a46387592f988cbd924e10a681a74bd96}{crear\+Asignatura}} (const string \&nombre)
+\begin{DoxyCompactList}\small\item\em Crea una nueva asignatura y lo asigna a asignaturas. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSistemaMatriculas_a8db6ae6560044a260640db08048a5632}{eliminar\+Asignatura}} (const string \&name)
+\begin{DoxyCompactList}\small\item\em Elemina la asignatura con el nombre name. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSistemaMatriculas_a2bbc3fc301a2a94aa302130f594769e5}{matricular}} (int id, const string \&asignatura)
+\begin{DoxyCompactList}\small\item\em Matricula el estudiante de numero de identificacion id a la asignatura dada. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSistemaMatriculas_a147df32c7a6465194f0dafa7306b5177}{desmatricular}} (int id, const string \&asignatura)
+\begin{DoxyCompactList}\small\item\em Desmatricula el estudiante de numero de identificacion id a la asignatura dada. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSistemaMatriculas_a0db0f6a8651d5bfdd4ac056932553fe0}{listar\+Estudiantes}} () const
+\begin{DoxyCompactList}\small\item\em Muestra por pantalla todos los estudiantes. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSistemaMatriculas_a17e2b3f8125931449219d8ce0bad0e3f}{listar\+Asignaturas}} () const
+\begin{DoxyCompactList}\small\item\em Muestra por pantalla todos los asignaturas. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSistemaMatriculas_a4ec30a2023935e59acf36f28f2354396}{estudiantes\+Por\+Asignatura}} (const string \&asignatura) const
+\begin{DoxyCompactList}\small\item\em Muestra por pantalla cada estudiante que esta matriculado en una asignatura. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+map$<$ int, \mbox{\hyperlink{classEstudiante}{Estudiante}} $>$ \mbox{\hyperlink{classSistemaMatriculas_a8756bb6bc01911c35d4df9b42a2b674c}{estudiantes}}
+\item 
+set$<$ \mbox{\hyperlink{classAsignatura}{Asignatura}} $>$ \mbox{\hyperlink{classSistemaMatriculas_a43a3a0a9eee764593cb7aea5833a9a31}{asignaturas}}
+\item 
+map$<$ string, set$<$ int $>$ $>$ \mbox{\hyperlink{classSistemaMatriculas_a0d6347b1356815e856fb1ed24a4de79b}{matriculas}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sistema que gestiona matriculas. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classSistemaMatriculas_a36418581bdcac2dd9ed623d3708172bf}\label{classSistemaMatriculas_a36418581bdcac2dd9ed623d3708172bf} 
+\index{SistemaMatriculas@{SistemaMatriculas}!SistemaMatriculas@{SistemaMatriculas}}
+\index{SistemaMatriculas@{SistemaMatriculas}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{SistemaMatriculas()}{SistemaMatriculas()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Sistema\+Matriculas\+::\+Sistema\+Matriculas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\Hypertarget{classSistemaMatriculas_a095cb61f25d002eabf267d23084cee0d}\label{classSistemaMatriculas_a095cb61f25d002eabf267d23084cee0d} 
+\index{SistemaMatriculas@{SistemaMatriculas}!SistemaMatriculas@{SistemaMatriculas}}
+\index{SistemaMatriculas@{SistemaMatriculas}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{SistemaMatriculas()}{SistemaMatriculas()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Sistema\+Matriculas\+::\+Sistema\+Matriculas (\begin{DoxyParamCaption}\item[{map$<$ int, \mbox{\hyperlink{classEstudiante}{Estudiante}} $>$}]{student,  }\item[{set$<$ \mbox{\hyperlink{classAsignatura}{Asignatura}} $>$}]{subject,  }\item[{map$<$ string, set$<$ int $>$ $>$}]{matri }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classSistemaMatriculas_a93464d310dfe66d3b351a8729b1bfd74}\label{classSistemaMatriculas_a93464d310dfe66d3b351a8729b1bfd74} 
+\index{SistemaMatriculas@{SistemaMatriculas}!altaEstudiante@{altaEstudiante}}
+\index{altaEstudiante@{altaEstudiante}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{altaEstudiante()}{altaEstudiante()}}
+{\footnotesize\ttfamily void Sistema\+Matriculas\+::alta\+Estudiante (\begin{DoxyParamCaption}\item[{const string \&}]{nombre }\end{DoxyParamCaption})}
+
+
+
+Crea un nuevo estudiante y lo asigna a estudiantes. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & numero de identificacion para el nuevo estudiante \\
+\hline
+{\em nombre} & del nuevo estudiante ~\newline
+ \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classSistemaMatriculas_acbf815708638cce79095505a747256ea}\label{classSistemaMatriculas_acbf815708638cce79095505a747256ea} 
+\index{SistemaMatriculas@{SistemaMatriculas}!bajaEstudiante@{bajaEstudiante}}
+\index{bajaEstudiante@{bajaEstudiante}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{bajaEstudiante()}{bajaEstudiante()}}
+{\footnotesize\ttfamily void Sistema\+Matriculas\+::baja\+Estudiante (\begin{DoxyParamCaption}\item[{int}]{id }\end{DoxyParamCaption})}
+
+
+
+Elimina el estudiante de identificador id de estudiantes. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & numero de identificacion del estudiante que va a se eleminado \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classSistemaMatriculas_a46387592f988cbd924e10a681a74bd96}\label{classSistemaMatriculas_a46387592f988cbd924e10a681a74bd96} 
+\index{SistemaMatriculas@{SistemaMatriculas}!crearAsignatura@{crearAsignatura}}
+\index{crearAsignatura@{crearAsignatura}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{crearAsignatura()}{crearAsignatura()}}
+{\footnotesize\ttfamily void Sistema\+Matriculas\+::crear\+Asignatura (\begin{DoxyParamCaption}\item[{const string \&}]{nombre }\end{DoxyParamCaption})}
+
+
+
+Crea una nueva asignatura y lo asigna a asignaturas. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em nombre} & de la nueva asignatura \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classSistemaMatriculas_a147df32c7a6465194f0dafa7306b5177}\label{classSistemaMatriculas_a147df32c7a6465194f0dafa7306b5177} 
+\index{SistemaMatriculas@{SistemaMatriculas}!desmatricular@{desmatricular}}
+\index{desmatricular@{desmatricular}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{desmatricular()}{desmatricular()}}
+{\footnotesize\ttfamily void Sistema\+Matriculas\+::desmatricular (\begin{DoxyParamCaption}\item[{int}]{id,  }\item[{const string \&}]{asignatura }\end{DoxyParamCaption})}
+
+
+
+Desmatricula el estudiante de numero de identificacion id a la asignatura dada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & numero de identificacion de unestudiante \\
+\hline
+{\em asignatura} & nombre de asignatura \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classSistemaMatriculas_a8db6ae6560044a260640db08048a5632}\label{classSistemaMatriculas_a8db6ae6560044a260640db08048a5632} 
+\index{SistemaMatriculas@{SistemaMatriculas}!eliminarAsignatura@{eliminarAsignatura}}
+\index{eliminarAsignatura@{eliminarAsignatura}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{eliminarAsignatura()}{eliminarAsignatura()}}
+{\footnotesize\ttfamily void Sistema\+Matriculas\+::eliminar\+Asignatura (\begin{DoxyParamCaption}\item[{const string \&}]{name }\end{DoxyParamCaption})}
+
+
+
+Elemina la asignatura con el nombre name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & es el nombre de la asignatura \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classSistemaMatriculas_a4ec30a2023935e59acf36f28f2354396}\label{classSistemaMatriculas_a4ec30a2023935e59acf36f28f2354396} 
+\index{SistemaMatriculas@{SistemaMatriculas}!estudiantesPorAsignatura@{estudiantesPorAsignatura}}
+\index{estudiantesPorAsignatura@{estudiantesPorAsignatura}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{estudiantesPorAsignatura()}{estudiantesPorAsignatura()}}
+{\footnotesize\ttfamily void Sistema\+Matriculas\+::estudiantes\+Por\+Asignatura (\begin{DoxyParamCaption}\item[{const string \&}]{asignatura }\end{DoxyParamCaption}) const}
+
+
+
+Muestra por pantalla cada estudiante que esta matriculado en una asignatura. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em asignatura} & nombre de asignatura \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classSistemaMatriculas_a17e2b3f8125931449219d8ce0bad0e3f}\label{classSistemaMatriculas_a17e2b3f8125931449219d8ce0bad0e3f} 
+\index{SistemaMatriculas@{SistemaMatriculas}!listarAsignaturas@{listarAsignaturas}}
+\index{listarAsignaturas@{listarAsignaturas}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{listarAsignaturas()}{listarAsignaturas()}}
+{\footnotesize\ttfamily void Sistema\+Matriculas\+::listar\+Asignaturas (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Muestra por pantalla todos los asignaturas. 
+
+\Hypertarget{classSistemaMatriculas_a0db0f6a8651d5bfdd4ac056932553fe0}\label{classSistemaMatriculas_a0db0f6a8651d5bfdd4ac056932553fe0} 
+\index{SistemaMatriculas@{SistemaMatriculas}!listarEstudiantes@{listarEstudiantes}}
+\index{listarEstudiantes@{listarEstudiantes}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{listarEstudiantes()}{listarEstudiantes()}}
+{\footnotesize\ttfamily void Sistema\+Matriculas\+::listar\+Estudiantes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Muestra por pantalla todos los estudiantes. 
+
+\Hypertarget{classSistemaMatriculas_a2bbc3fc301a2a94aa302130f594769e5}\label{classSistemaMatriculas_a2bbc3fc301a2a94aa302130f594769e5} 
+\index{SistemaMatriculas@{SistemaMatriculas}!matricular@{matricular}}
+\index{matricular@{matricular}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{matricular()}{matricular()}}
+{\footnotesize\ttfamily void Sistema\+Matriculas\+::matricular (\begin{DoxyParamCaption}\item[{int}]{id,  }\item[{const string \&}]{asignatura }\end{DoxyParamCaption})}
+
+
+
+Matricula el estudiante de numero de identificacion id a la asignatura dada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em id} & numero de identificacion de un estudiante \\
+\hline
+{\em asignatura} & nombre de asignatura \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classSistemaMatriculas_a43a3a0a9eee764593cb7aea5833a9a31}\label{classSistemaMatriculas_a43a3a0a9eee764593cb7aea5833a9a31} 
+\index{SistemaMatriculas@{SistemaMatriculas}!asignaturas@{asignaturas}}
+\index{asignaturas@{asignaturas}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{asignaturas}{asignaturas}}
+{\footnotesize\ttfamily set$<$\mbox{\hyperlink{classAsignatura}{Asignatura}}$>$ Sistema\+Matriculas\+::asignaturas\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classSistemaMatriculas_a8756bb6bc01911c35d4df9b42a2b674c}\label{classSistemaMatriculas_a8756bb6bc01911c35d4df9b42a2b674c} 
+\index{SistemaMatriculas@{SistemaMatriculas}!estudiantes@{estudiantes}}
+\index{estudiantes@{estudiantes}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{estudiantes}{estudiantes}}
+{\footnotesize\ttfamily map$<$int, \mbox{\hyperlink{classEstudiante}{Estudiante}}$>$ Sistema\+Matriculas\+::estudiantes\hspace{0.3cm}{\ttfamily [private]}}
+
+\Hypertarget{classSistemaMatriculas_a0d6347b1356815e856fb1ed24a4de79b}\label{classSistemaMatriculas_a0d6347b1356815e856fb1ed24a4de79b} 
+\index{SistemaMatriculas@{SistemaMatriculas}!matriculas@{matriculas}}
+\index{matriculas@{matriculas}!SistemaMatriculas@{SistemaMatriculas}}
+\doxysubsubsection{\texorpdfstring{matriculas}{matriculas}}
+{\footnotesize\ttfamily map$<$string, set$<$int$>$ $>$ Sistema\+Matriculas\+::matriculas\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/\mbox{\hyperlink{SistemaMatriculas_8h}{Sistema\+Matriculas.\+h}}\item 
+src/\mbox{\hyperlink{SistemaMatriculas_8cpp}{Sistema\+Matriculas.\+cpp}}\end{DoxyCompactItemize}
